@@ -5,6 +5,7 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "sigma",
+    "owner": "aristide2005s-team",
     "platforms": ["android"],
     "android": {
       "package": "com.sigma.app",
