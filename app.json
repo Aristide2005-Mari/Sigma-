@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "SIGMA 2.0",
-    "slug": "sigma-2-0",
+    "slug": "sigma-20",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "sigma",
@@ -12,6 +12,11 @@
     },
     "ios": {
       "bundleIdentifier": "com.sigma.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "90cb47af-e9d6-4ff9-9329-a38da34435a9"
+      }
     }
   }
 }
